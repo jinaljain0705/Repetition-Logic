@@ -1,6 +1,9 @@
 # 💻 Mini Project: Smart Café Billing System
+
 📝 Project Definition
+
  📌 Title: Smart Café Billing System
+ 
  💡 Objective: 
 To create a JavaScript-based console and web page application that allows a café to take customer orders, calculate bills, apply discounts, change passwords, and generate a sales report — all using only do…while loops, if-else conditions, and variables (no arrays, no functions). The program should keep running until the user exits.
 
