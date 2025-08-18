@@ -85,7 +85,7 @@ Output:
 ![PlaceOrder](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/PlaceOrder.png)
 ![Menu](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/Menu.png)
 ![ViewBill](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/ViewBill.png)
-![ApplyDiscount](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/PlaceOrder.png)
+![ApplyDiscount](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/ApplyDiscount.png)
 ![ChangePassword](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/PlaceOrder.png)
 ![CafeReport](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/PlaceOrder.png)
 
