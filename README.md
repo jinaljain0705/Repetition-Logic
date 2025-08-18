@@ -1,1 +1,1 @@
-# Smart Café Billing System
+# Smart Cafe Billing System
