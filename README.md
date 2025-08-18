@@ -81,5 +81,6 @@ do…while loops for menus
 Comparison & Logical Operators
 String comparisons for password logic
 
-
+Output:
+![PlaceOrder](https://github.com/jinaljain0705/Repetition-Logic/blob/main/Output/PlaceOrder.png)
 
